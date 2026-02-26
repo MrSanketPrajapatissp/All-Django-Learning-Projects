@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Addition Page</title>
+  </head>
+  <body>
+    <div>
+      <form action="#" method="post">
+        {% csrf_token %}
+        <input type="number" name="num1" placeholder="Enter first number" />
+        <input type="number" name="num2" placeholder="Enter second number" />
+        <button type="Compute">Add</button>
+      </form>
+
+      {% if result %}
+      <h3>RESULT : {{result}}</h3>
+      {% endif %}
+
+    </div>
+  </body>
+</html>
